@@ -11,19 +11,22 @@ In order to build CIP you will need to set up your environment with the followin
 *[SVN](http://subversion.apache.org/packages.html) > 1.7: Subversion control system
 *[Anaconda](https://store.continuum.io/cshop/anaconda/) = 2.1: Anaconda is the python distribution used by CIP to handle the python dependencies.
 ###Installation notes about Anaconda
-The simplest way is to perform a full installation of the Anaconda distribution. If you prefer a more lightweight approach, you can install the Miniconda package. This is a barebone python with the conda installer. Make sure that you update your Anaconda distribution with the following packages that are used by CIP:
-
-   ```bash 
-   conda install pip numpy scipy cython scikit-learn vtk
-   pip install nipype pynrrd pydicom
-   ```
+The simplest way is to perform a full installation of the Anaconda distribution. If you prefer a more lightweight approach, you can install the Miniconda package. This is a barebone python with the conda installer. Make sure that you update your Anaconda distribution with the following packages that are used by CIP by launching a terminal and running:
+```bash 
+conda install pip numpy scipy cython scikit-learn vtk
+pip install nipype pynrrd pydicom
+```
 
 ## Building CIP
-
+Launch a terminal and execute
 ```bash
 git clone https://github.com/acil-bwh/ChestImagingPlatform.git
 mkdir ChestImagingPlatform-build
 cd ChestImagingPlatform-build
 ccmake ../ChestImagingPlatform
-make
 ````
+
+CMake will give you the options to set-up different configuration options. Make sure that the SuperBuild option is marked if you want CIP to install and compile all the dependencies for you. Then run configure and generate on cmake. After that all you have to do is to build CIP
+
+```make -j 2```
+
