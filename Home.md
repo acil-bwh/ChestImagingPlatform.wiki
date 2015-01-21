@@ -36,8 +36,8 @@ CMake will give you the options to set-up different configuration options. Make 
 CIP testing environment is powered by CDash. Here you can see the status of the toolkit [CIP CDash](http://cdash.airwayinspector.org/index.php?project=CIP)
 
 # CIP mailing list
-[CIP google groups](chestimagingplatform-users@googlegroups.com)
+chestimagingplatform-users@googlegroups.com
  
 # Additional information about CIP
 
-Breakout session during the Slicer Project Week [](http://www.na-mic.org/Wiki/index.php/2015_Winter_Project_Week_COPD_Breakout)
+Breakout session during the [Slicer Project Week](http://www.na-mic.org/Wiki/index.php/2015_Winter_Project_Week_COPD_Breakout)
