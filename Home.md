@@ -1,4 +1,4 @@
-# Welcome to the ChestImagingPlatform wiki!
+# Welcome to the ChestImagingPlatform
 The ChestImagingPlatform (CIP) is open-source library for image-based phenotyping of Chest CT images. This toolkit is developed at Brigham and Women's Hospital under funding for the NIH NHLBI.
 
 #Building Instructions
@@ -13,12 +13,17 @@ In order to build CIP you will need to set up your environment with the followin
 ###Installation notes about Anaconda
 The simplest way is to perform a full installation of the Anaconda distribution. If you prefer a more lightweight approach, you can install the Miniconda package. This is a barebone python with the conda installer. Make sure that you update your Anaconda distribution with the following packages that are used by CIP:
 
-`conda install pip numpy scipy cython scikit-learn vtk`
-`pip install nipype pynrrd pydicom`
+   ```bash 
+   conda install pip numpy scipy cython scikit-learn vtk
+   pip install nipype pynrrd pydicom
+   ```
 
 ## Building CIP
 
-`git clone https://github.com/acil-bwh/ChestImagingPlatform.git
+```bash
+git clone https://github.com/acil-bwh/ChestImagingPlatform.git
 mkdir ChestImagingPlatform-build
 cd ChestImagingPlatform-build
-ccmake ../ChestImagingPlatform`
+ccmake ../ChestImagingPlatform
+make
+````
