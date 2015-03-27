@@ -22,7 +22,7 @@ pip install nipype pynrrd pydicom
 ## Building CIP
 Launch a terminal and execute
 ```bash
-git clone https://github.com/acil-bwh/ChestImagingPlatform.git
+git clone -b master https://github.com/acil-bwh/ChestImagingPlatform.git
 mkdir ChestImagingPlatform-build
 cd ChestImagingPlatform-build
 ccmake ../ChestImagingPlatform
