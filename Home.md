@@ -41,3 +41,7 @@ chestimagingplatform-users@googlegroups.com
 # Additional information about CIP
 
 Breakout session during the [Slicer Project Week](http://www.na-mic.org/Wiki/index.php/2015_Winter_Project_Week_COPD_Breakout)
+
+# Contributing code
+
+CIP github repository follows the following [branch convention] (http://nvie.com/posts/a-successful-git-branching-model/)
