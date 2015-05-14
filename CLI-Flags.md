@@ -1,2 +1,2 @@
-| ct | Input/output CT (single) file|
+| Flag | Description |
 |----|------------------------------|
