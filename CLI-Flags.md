@@ -6,4 +6,7 @@
 | [f,m][ct,lm] | fixed/moving CT/label map file | remove? |
 | [i,o]tx | Input/output transform | t
 | [i,o]xml | Input/output xml file | x
+| [i,o]p | Input/output particles | 
 | dim | dimensions
+
+When there is no ambiguity possible, i and o can be used generically to designate input/output.
