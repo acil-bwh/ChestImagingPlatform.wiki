@@ -26,15 +26,15 @@ CMake will give you the options to set-up different configuration options. Make 
 ----------------------------
 
 Building CIP on Sierra 10.12.13, I was getting a build error locating OPENGL_INCLUDE_DIR with both vtk 6 and 7:
- 
+```bash 
 CMake Error: The following variables are used in this project, but they are set to NOTFOUND.
 Please set them or make sure they are set and tested correctly in the CMake files:
 OPENGL_INCLUDE_DIR (ADVANCED)
-
+````
 To fix this, specifying the cmake variable OPENGL_INCLUDE_DIR in the command line was necessary:
+```bash 
 ccmake  ../ChestImagingPlatform -DOPENGL_INCLUDE_DIR:STRING=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/OpenGL.framework/Versions/A/Headers/
-
-
+````
 # Dashboard
 CIP testing environment is powered by CDash. Here you can see the status of the toolkit [CIP CDash](http://cdash.airwayinspector.org/index.php?project=CIP)
 
