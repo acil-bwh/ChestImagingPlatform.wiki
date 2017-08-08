@@ -7,7 +7,7 @@ The ChestImagingPlatform (CIP) is open-source library for image-based phenotypin
 In order to build CIP you will need to set up your environment with the following prerequisites
 
 ##Prerequisites
-1. [CMake](http://www.cmake.org/download/) > 2.8.9: CIP uses CMake for cross-platform building.
+1. [CMake](http://www.cmake.org/download/) > 3.5.0: CIP uses CMake for cross-platform building.
 2. [Git](http://git-scm.com) > 1.7.10: Distributed version control system. CIP is hosted in GitHub. Additional dependencies will be retrieved using git tools.
 3. [SVN](http://subversion.apache.org/packages.html) > 1.7: Subversion control system.
 
