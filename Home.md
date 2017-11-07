@@ -36,7 +36,7 @@ To fix this, specifying the cmake variable OPENGL_INCLUDE_DIR in the command lin
 ccmake  ../ChestImagingPlatform -DOPENGL_INCLUDE_DIR:STRING=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/OpenGL.framework/Versions/A/Headers/
 ````
 # Dashboard
-CIP testing environment is powered by CDash. Here you can see the status of the toolkit [CIP CDash](http://cdash.airwayinspector.org/index.php?project=CIP)
+CIP testing environment is powered by CDash. Here you can see the status of the toolkit [CIP CDash](http://cdash.chestimagingplatform.org/index.php?project=CIP)
 
 # CIP mailing list
 chestimagingplatform-users@googlegroups.com
