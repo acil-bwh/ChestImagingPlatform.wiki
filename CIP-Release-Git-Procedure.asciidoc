@@ -1,4 +1,4 @@
-1. Merge develop into release with no fast foward
+1. Merge develop into release with no fast forward
 git checkout release
 git merge --no-ff develop
 
